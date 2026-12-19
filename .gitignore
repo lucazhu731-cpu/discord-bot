@@ -1,0 +1,5 @@
+# Il token del bot non va mai su GitHub
+token.txt
+.venv/
+__pycache__/
+.DS_Store
